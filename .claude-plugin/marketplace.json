@@ -1,0 +1,27 @@
+{
+  "name": "gilded",
+  "owner": {
+    "name": "Gilded Financial",
+    "url": "https://gildedfinancial.com"
+  },
+  "description": "Official Gilded Financial plugin marketplace: Canadian financial planning skills and the Gilded MCP server.",
+  "plugins": [
+    {
+      "name": "gilded",
+      "source": "./",
+      "description": "Canadian financial planning with Gilded: track net worth, project retirement, and model what-if scenarios against your real financial data.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Gilded Financial",
+        "url": "https://gildedfinancial.com"
+      },
+      "keywords": [
+        "finance",
+        "financial-planning",
+        "retirement",
+        "net-worth",
+        "canada"
+      ]
+    }
+  ]
+}

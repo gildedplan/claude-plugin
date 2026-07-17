@@ -1,0 +1,29 @@
+{
+  "name": "gilded",
+  "displayName": "Gilded Financial Planning",
+  "version": "0.1.0",
+  "description": "Canadian financial planning with Gilded: track net worth, project retirement, and model what-if scenarios against your real financial data.",
+  "author": {
+    "name": "Gilded Financial",
+    "url": "https://gildedfinancial.com"
+  },
+  "homepage": "https://gildedfinancial.com",
+  "repository": "https://github.com/gildedplan/claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "finance",
+    "financial-planning",
+    "retirement",
+    "net-worth",
+    "canada",
+    "rrsp",
+    "tfsa",
+    "fire"
+  ],
+  "mcpServers": {
+    "gilded": {
+      "type": "http",
+      "url": "https://app.gildedfinancial.com/api/mcp"
+    }
+  }
+}
